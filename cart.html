@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thala 7 - Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">Thala 7</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Brands</a></li>
+            <li><a href="#">More ▼</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#">🔍</a>
+            <a href="cart.html">🛒</a>
+            <a href="#">👤</a>
+        </div>
+    </header>
+
+    <div class="cart-container">
+        <h1>Shopping Cart</h1>
+        
+        <div class="cart-main">
+            <!-- Left: Cart Items Table -->
+            <div class="cart-items">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Seven By M.S.Dhoni Women's...</td>
+                            <td>
+                                <div class="qty-control">
+                                    <button>-</button>
+                                    <span>1</span>
+                                    <button>+</button>
+                                </div>
+                            </td>
+                            <td>₹4,999</td>
+                            <td><button class="remove">✖</button></td>
+                        </tr>
+                        <tr>
+                            <td>Seven By M.S.Dhoni Women's...</td>
+                            <td>
+                                <div class="qty-control">
+                                    <button>-</button>
+                                    <span>1</span>
+                                    <button>+</button>
+                                </div>
+                            </td>
+                            <td>₹4,999</td>
+                            <td><button class="remove">✖</button></td>
+                        </tr>
+                        <tr>
+                            <td>Seven By M.S.Dhoni Women's...</td>
+                            <td>
+                                <div class="qty-control">
+                                    <button>-</button>
+                                    <span>1</span>
+                                    <button>+</button>
+                                </div>
+                            </td>
+                            <td>₹3,000</td>
+                            <td><button class="remove">✖</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Right: Order Summary -->
+            <div class="cart-summary">
+                <div class="coupon">
+                    <input type="text" placeholder="Enter Coupon Code">
+                    <button>Apply Coupon</button>
+                </div>
+                <div class="summary-details">
+                    <p>Sub Total <span>₹4,700</span></p>
+                    <p>Taxes (if applicable) <span>₹199</span></p>
+                    <p>Discount <span>₹0</span></p>
+                    <p class="total">Total <span>₹4,999</span></p>
+                </div>
+                <a href="checkout.html" class="pay-btn">Pay Now ₹4,999</a>
+                <div class="payment-icons">
+                    <span>JISCURE</span>
+                    <span>Razorpay</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

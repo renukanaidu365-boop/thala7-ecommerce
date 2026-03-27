@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thala 7 - Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">Thala 7</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Brands</a></li>
+            <li><a href="#">More ▼</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#">🔍</a>
+            <a href="cart.html">🛒</a>
+            <a href="#">👤</a>
+        </div>
+    </header>
+
+    <div class="checkout-container">
+        <h1>Checkout</h1>
+        
+        <div class="checkout-main">
+            <!-- Left: Payment Form -->
+            <div class="payment-form">
+                <h3>Contact Details</h3>
+                <label>Email ID</label>
+                <input type="email" placeholder="John Doe">
+                
+                <h3>Payment</h3>
+                <div class="payment-options">
+                    <button class="active">Card</button>
+                    <button>Crypto</button>
+                    <button>Bank</button>
+                </div>
+                
+                <div class="card-details">
+                    <input type="text" placeholder="Card Number">
+                    <div class="row">
+                        <input type="text" placeholder="Expiry (MM/YY)">
+                        <input type="text" placeholder="CVV">
+                    </div>
+                    <div class="row">
+                        <input type="text" placeholder="Country">
+                        <input type="text" placeholder="ZIP">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right: Order Summary -->
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div class="coupon">
+                    <input type="text" placeholder="Enter Coupon Code">
+                    <button>Apply Coupon</button>
+                </div>
+                <div class="summary-details">
+                    <p>Sub Total <span>₹4,700</span></p>
+                    <p>Taxes (if applicable) <span>₹199</span></p>
+                    <p>Discount <span>₹0</span></p>
+                    <p class="total">Total <span>₹4,999</span></p>
+                </div>
+                <a href="#" class="pay-btn">Pay Now ₹4,999</a>
+                <div class="payment-icons">
+                    <span>Secure</span>
+                    <span>Razorpay</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
